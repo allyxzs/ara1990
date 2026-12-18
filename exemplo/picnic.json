@@ -1,0 +1,29 @@
+{
+  "people": 6,
+  "hours_out": 3,
+  "ambient_c": 29,
+  "cooler_liters": 24,
+  "ice_kg": 6,
+  "menu": [
+    {
+      "name": "sandwiches",
+      "perishable": true,
+      "grams_per_person": 180
+    },
+    {
+      "name": "fruit salad",
+      "perishable": true,
+      "grams_per_person": 120
+    },
+    {
+      "name": "chips",
+      "perishable": false,
+      "grams_per_person": 60
+    },
+    {
+      "name": "cookies",
+      "perishable": false,
+      "grams_per_person": 50
+    }
+  ]
+}
